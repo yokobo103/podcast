@@ -64,6 +64,16 @@ https://yokobo-ai-lab.vercel.app/]]></itunes:summary>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <item>
+    <title>#80 自分の「わかりたい」に合わせて、教材を作る</title>
+    <description><![CDATA[<p>研究ログ 第80回目は</p><p><br></p><p>自分の「わかりたい」に合わせて、教材を作る</p><p><br></p><p>最近、MetaのAIエージェント「Muse」と一緒に、XRD（X線構造解析）を視覚的に学ぶためのサイトを作っています。仕事で扱っているものの、なかなか難しい内容なので、自分にも分かりやすい形で説明できるツールがあったらいいなと思ったのがきっかけです。</p><p><br></p><p>以前作ったくすりづくりゲームも含め、最近は学習ツールばかり作っていることに気づきました。教科書や誰かが作った教材を使うだけでなく、自分が理解したいことに合わせて教材そのものを作れる。そんな学び方が、AI時代には広がっていくのかもしれません。</p><p><br></p><p>僕自身、数式よりもイメージで理解する方が得意なので、頭の中の漠然としたイメージをAIとの対話で形にしていくことにハマっています。今回作っているXRD学習サイトも、まだアップデート中ですが、よかったら見てみてください。</p><p><br></p><p>XRD Playground</p><p><a href="https://yokobo103.github.io/xrd-playground/">https://yokobo103.github.io/xrd-playground/</a></p><p><br></p><p>▼よこぼのAIラボ</p><p>AIで遊びながら、ゲーム・3D・動画・Web開発などを実験中。</p><p>日々の気づきや研究ログを発信しています。</p><p><a href="https://yokobo-ai-lab.vercel.app">https://yokobo-ai-lab.vercel.app</a></p>]]></description>
+    <pubDate>Mon, 30 Nov 2026 09:00:00 +0900</pubDate>
+    <enclosure url="https://yokobo-podcast.yokobo-ai-lab.workers.dev/podcast/ep080.mp3" length="7327704" type="audio/mpeg"/>
+    <guid isPermaLink="false">yokobo-lab-ep080</guid>
+    <itunes:duration>457</itunes:duration>
+    <itunes:episode>80</itunes:episode>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>#79 「若手社員に何を求めますか？」と聞かれて、言葉に詰まった</title>
     <description><![CDATA[<p>研究ログ 第79回目は</p><p><br></p><p>「若手社員に何を求めますか？」と聞かれて、言葉に詰まった</p><p><br></p><p>会社のキャリアインタビューで、後輩社員から「若手社員に何を求めますか？」と聞かれ、答えに詰まりました。とっさには「仕事を楽しんでほしい」と答えたものの、改めて考えると、楽しさだけを求めているわけではないことに気づきました。</p><p><br></p><p>大切なのは、日々の仕事の中で気づきや学びを得ること。環境の変化に気づいて動けることは、本人にとっても組織にとっても重要で、気づきや学びが仕事の楽しさや、続けていく力にもつながっていくのだと思います。</p><p><br></p><p>一方で、それを本人に丸投げするリーダーにはなりたくない。一緒に働く人が楽しく仕事を続けられるように、気づきや学びが生まれる環境を作りたい。答えに詰まった質問をきっかけに、自分がチームにどう関わりたいのかを考えた研究ログです。</p><p><br></p><p>▼よこぼのAIラボ</p><p>AIで遊びながら、ゲーム・3D・動画・Web開発などを実験中。</p><p>日々の気づきや研究ログを発信しています。</p><p><a href="https://yokobo-ai-lab.vercel.app">https://yokobo-ai-lab.vercel.app</a></p>]]></description>
     <pubDate>Fri, 27 Nov 2026 09:00:00 +0900</pubDate>
