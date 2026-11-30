@@ -64,6 +64,16 @@ https://yokobo-ai-lab.vercel.app/]]></itunes:summary>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <item>
+    <title>#81 文章を書く前に、思いの丈をAIにぶつけてみる</title>
+    <description><![CDATA[<p>研究ログ 第81回目は</p><p><br></p><p>文章を書く前に、思いの丈をAIにぶつけてみる</p><p><br></p><p>最近、文章を書く前に、まずAIに自分の考えていることを音声で話すようになりました。会社のアンケートで10個ほどの質問に答えるときも、制度について思っていることを10分、15分ほど話したら、AIがそれぞれの回答に整えてくれました。AIが文章を作ったというより、自分の考えを成形してくれた感覚です。</p><p><br></p><p>AXエバンジェリスト講座の最終課題でも、GPTにインタビュー形式で質問してもらい、答えをひたすら話すことで、ほとんどの設問を書き終えることができました。手で書くと文章らしく整えようとしてしまうけれど、音声なら頭の中にあることをそのまま出しやすい。そこからAIにまとめてもらう方法が、とても楽だと感じています。</p><p><br></p><p>さらに、KindleのハイライトをAIに渡して、おすすめ本の推薦文を書いてもらったところ、ほとんど手直しせずに使える文章になりました。普段から自分の話し方や考え方をAIに伝えているからこそできたことかもしれません。AIに書かせる前に、まず思いの丈をぶつけてみる使い方についてお話ししています。</p><p><br></p><p>▼よこぼのAIラボ</p><p>AIで遊びながら、ゲーム・3D・動画・Web開発などを実験中。</p><p>日々の気づきや研究ログを発信しています。</p><p><a href="https://yokobo-ai-lab.vercel.app">https://yokobo-ai-lab.vercel.app</a></p>]]></description>
+    <pubDate>Tue, 01 Dec 2026 09:00:00 +0900</pubDate>
+    <enclosure url="https://yokobo-podcast.yokobo-ai-lab.workers.dev/podcast/ep081.mp3" length="9353970" type="audio/mpeg"/>
+    <guid isPermaLink="false">yokobo-lab-ep081</guid>
+    <itunes:duration>584</itunes:duration>
+    <itunes:episode>81</itunes:episode>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>#80 自分の「わかりたい」に合わせて、教材を作る</title>
     <description><![CDATA[<p>研究ログ 第80回目は</p><p><br></p><p>自分の「わかりたい」に合わせて、教材を作る</p><p><br></p><p>最近、MetaのAIエージェント「Muse」と一緒に、XRD（X線構造解析）を視覚的に学ぶためのサイトを作っています。仕事で扱っているものの、なかなか難しい内容なので、自分にも分かりやすい形で説明できるツールがあったらいいなと思ったのがきっかけです。</p><p><br></p><p>以前作ったくすりづくりゲームも含め、最近は学習ツールばかり作っていることに気づきました。教科書や誰かが作った教材を使うだけでなく、自分が理解したいことに合わせて教材そのものを作れる。そんな学び方が、AI時代には広がっていくのかもしれません。</p><p><br></p><p>僕自身、数式よりもイメージで理解する方が得意なので、頭の中の漠然としたイメージをAIとの対話で形にしていくことにハマっています。今回作っているXRD学習サイトも、まだアップデート中ですが、よかったら見てみてください。</p><p><br></p><p>XRD Playground</p><p><a href="https://yokobo103.github.io/xrd-playground/">https://yokobo103.github.io/xrd-playground/</a></p><p><br></p><p>▼よこぼのAIラボ</p><p>AIで遊びながら、ゲーム・3D・動画・Web開発などを実験中。</p><p>日々の気づきや研究ログを発信しています。</p><p><a href="https://yokobo-ai-lab.vercel.app">https://yokobo-ai-lab.vercel.app</a></p>]]></description>
     <pubDate>Mon, 30 Nov 2026 09:00:00 +0900</pubDate>
@@ -115,7 +125,7 @@ https://yokobo-ai-lab.vercel.app/]]></itunes:summary>
   </item>
   <item>
     <title>#74 AXエバンジェリストに俺はなる！</title>
-    <description><![CDATA[<p>研究ログ 第74回目は</p><p><br></p><p>AXエバンジェリストに俺はなる！</p><p><br></p><p>東京大学の松尾研究室が主催するAX Evangelist講座を受講しています。パロアルトインサイトCEOの石角さんの講義で聞いた、AIを社内に導入していくための勉強会の事例がとても面白かったので、その話をしました。</p><p><br></p><p>人事部の一メンバーが勉強会を開き、興味を持った他部署の人とのつながりから情報を集め、自分の部署の課題をAIで解決する活動を組織全体へ広げていった事例。組織には、まず自分で試す人、ルールがあれば動く人、証拠がないと動かない人など、さまざまなタイプがいます。それぞれの強みを理解し、どうすれば動いてもらえるかを考えることが大切だと学びました。</p><p><br></p><p>まだ信じていない人に信じてもらい、橋がかかっていないところに橋をかけるのがエバンジェリスト。講座を通じて、自分もそうなりたいんだと気づいた研究ログです。</p><p><br></p><p>▼よこぼのAIラボ</p><p>AIで遊びながら、ゲーム・3D・動画・Web開発などを実験中。</p><p>日々の気づきや研究ログを発信しています。</p><p><a href="https://yokobo-ai-lab.vercel.app">https://yokobo-ai-lab.vercel.app</a></p>]]></description>
+    <description><![CDATA[<p>研究ログ 第74回目は</p><p><br></p><p>AXエバンジェリストに俺はなる！</p><p><br></p><p>東京大学の松尾研究室が主催するAXエバンジェリスト講座を受講しています。パロアルトインサイトCEOの石角さんの講義で聞いた、AIを社内に導入していくための勉強会の事例がとても面白かったので、その話をしました。</p><p><br></p><p>人事部の一メンバーが勉強会を開き、興味を持った他部署の人とのつながりから情報を集め、自分の部署の課題をAIで解決する活動を組織全体へ広げていった事例。組織には、まず自分で試す人、ルールがあれば動く人、証拠がないと動かない人など、さまざまなタイプがいます。それぞれの強みを理解し、どうすれば動いてもらえるかを考えることが大切だと学びました。</p><p><br></p><p>まだ信じていない人に信じてもらい、橋がかかっていないところに橋をかけるのがエバンジェリスト。講座を通じて、自分もそうなりたいんだと気づいた研究ログです。</p><p><br></p><p>▼よこぼのAIラボ</p><p>AIで遊びながら、ゲーム・3D・動画・Web開発などを実験中。</p><p>日々の気づきや研究ログを発信しています。</p><p><a href="https://yokobo-ai-lab.vercel.app">https://yokobo-ai-lab.vercel.app</a></p>]]></description>
     <pubDate>Thu, 19 Nov 2026 09:00:00 +0900</pubDate>
     <enclosure url="https://yokobo-podcast.yokobo-ai-lab.workers.dev/podcast/ep074.mp3" length="10485804" type="audio/mpeg"/>
     <guid isPermaLink="false">yokobo-lab-ep074</guid>
