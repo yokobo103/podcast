@@ -64,6 +64,16 @@ https://yokobo-ai-lab.vercel.app/]]></itunes:summary>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <item>
+    <title>#84 AIの目、人間の目</title>
+    <description><![CDATA[<p>研究ログ 第84回目は</p><p><br></p><p>AIの目、人間の目</p><p><br></p><p>最近、AIと一緒に学習ツールを作る中で、AIの目と人間の目はかなり違うと感じています。AIは画面にある大量の文字や情報を一瞬で読める一方、人間は画面の一部分を見ながら、順番に情報を受け取ります。ボタンと、同時に見てほしい情報が離れているだけでも、人間にとっては使いにくくなります。</p><p><br></p><p>くすりづくりゲームの解説画面で「次へ」ボタンが離れた場所に置かれていたり、情報を詰め込みすぎていたり。人間なら何となく気づける違和感を、AIはすぐに「問題ありません」と判断してしまうことがあります。そこで最近は、Codexに裏側のコードを先に見せず、画面を実際に操作しながら、スクリーンショットを撮って改善点を探してもらう試みを始めました。</p><p><br></p><p>AIの視野や文字認識と、人間の視線や時間の流れのギャップをどう埋めるか。AIに人間の見え方を技術的に再現してもらうことで、より使いやすいツールを作れるかもしれません。アップデート中のくすりづくりゲームや、XRDの学習ツールについてもお話ししています。</p><p><br></p><p>くすりづくりシミュレーター</p><p><a href="https://enjoytabletmaking.vercel.app">https://enjoytabletmaking.vercel.app</a></p><p><br></p><p>XRD Playground</p><p><a href="https://yokobo103.github.io/xrd-playground/">https://yokobo103.github.io/xrd-playground/</a></p><p><br></p><p>▼よこぼのAIラボ</p><p>AIで遊びながら、ゲーム・3D・動画・Web開発などを実験中。</p><p>日々の気づきや研究ログを発信しています。</p><p><a href="https://yokobo-ai-lab.vercel.app">https://yokobo-ai-lab.vercel.app</a></p>]]></description>
+    <pubDate>Fri, 04 Dec 2026 09:00:00 +0900</pubDate>
+    <enclosure url="https://yokobo-podcast.yokobo-ai-lab.workers.dev/podcast/ep084.mp3" length="8816057" type="audio/mpeg"/>
+    <guid isPermaLink="false">yokobo-lab-ep084</guid>
+    <itunes:duration>550</itunes:duration>
+    <itunes:episode>84</itunes:episode>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>#83 脳の一部は鍋をずっと見つめてる</title>
     <description><![CDATA[<p>研究ログ 第83回目は</p><p><br></p><p>脳の一部は鍋をずっと見つめてる</p><p><br></p><p>『思考の整理学』を読み進める中で、「見つめる鍋は煮えない」ということわざの話が出てきました。鍋をずっと見つめて、ふたを開けたり閉めたりしていると、なかなか煮えない。思考も同じで、一つのことを考え続けるだけでなく、いったん別のことをして、考えを寝かせる時間が大切なのだそうです。</p><p><br></p><p>一方で、AIによって思考が高速化した今、MuseやCodexを動かしながら、脳の一部がずっと進捗を気にしているような感覚があります。AIへの信頼度が高い人ほど認知負荷が低い傾向がある、という研究にも触れながら、AIに任せきれない部分があると負荷が高くなるのかもしれない、と考えました。</p><p><br></p><p>AIを使わない時間をつくること。本を読んだり、歩いたり、ポッドキャストで話したり、別のことに集中すること。そうやって鍋を火にかけたまま、少し離れておく時間が、これからはますます重要になるのかもしれません。AIによる認知負荷について考えた研究ログです。</p><p><br></p><p>▼よこぼのAIラボ</p><p>AIで遊びながら、ゲーム・3D・動画・Web開発などを実験中。</p><p>日々の気づきや研究ログを発信しています。</p><p><a href="https://yokobo-ai-lab.vercel.app">https://yokobo-ai-lab.vercel.app</a></p>]]></description>
     <pubDate>Thu, 03 Dec 2026 09:00:00 +0900</pubDate>
