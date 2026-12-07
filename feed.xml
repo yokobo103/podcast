@@ -64,6 +64,16 @@ https://yokobo-ai-lab.vercel.app/]]></itunes:summary>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <item>
+    <title>#85 世界を広げること、意思を持つこと</title>
+    <description><![CDATA[<p>研究ログ 第85回目は</p><p><br></p><p>世界を広げること、意思を持つこと</p><p><br></p><p>今の仕事の範囲にとどまらず、隣の部署や工場など、普段とは違う世界に興味を持つ人たちの姿勢がいいなと感じています。自分の仕事の外側を見に行くことには、どんな意味があるのでしょうか。</p><p><br></p><p>社会は分業によって効率化してきた一方で、自分の世界だけを深掘りすると、全体を見渡しにくくなります。視野が狭いままだと、部分最適になったり、問いの立て方や問題の解決方法が限られたりする。だからこそ、いろいろな世界を見て、いろいろな見方をすることが大切なのかもしれません。</p><p><br></p><p>会社をよくしたいのか、業界をよくしたいのか、もっと大きな範囲をよくしたいのか。どの大きさで世界を見るかによって、持つ問いも、選ぶ方法も変わってきます。自分の世界を広げることについて、考えた研究ログです。</p><p><br></p><p>▼よこぼのAIラボ</p><p>AIで遊びながら、ゲーム・3D・動画・Web開発などを実験中。</p><p>日々の気づきや研究ログを発信しています。</p><p><a href="https://yokobo-ai-lab.vercel.app">https://yokobo-ai-lab.vercel.app</a></p>]]></description>
+    <pubDate>Mon, 07 Dec 2026 09:00:00 +0900</pubDate>
+    <enclosure url="https://yokobo-podcast.yokobo-ai-lab.workers.dev/podcast/ep085.mp3" length="9983417" type="audio/mpeg"/>
+    <guid isPermaLink="false">yokobo-lab-ep085</guid>
+    <itunes:duration>623</itunes:duration>
+    <itunes:episode>85</itunes:episode>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>#84 AIの目、人間の目</title>
     <description><![CDATA[<p>研究ログ 第84回目は</p><p><br></p><p>AIの目、人間の目</p><p><br></p><p>最近、AIと一緒に学習ツールを作る中で、AIの目と人間の目はかなり違うと感じています。AIは画面にある大量の文字や情報を一瞬で読める一方、人間は画面の一部分を見ながら、順番に情報を受け取ります。ボタンと、同時に見てほしい情報が離れているだけでも、人間にとっては使いにくくなります。</p><p><br></p><p>くすりづくりゲームの解説画面で「次へ」ボタンが離れた場所に置かれていたり、情報を詰め込みすぎていたり。人間なら何となく気づける違和感を、AIはすぐに「問題ありません」と判断してしまうことがあります。そこで最近は、Codexに裏側のコードを先に見せず、画面を実際に操作しながら、スクリーンショットを撮って改善点を探してもらう試みを始めました。</p><p><br></p><p>AIの視野や文字認識と、人間の視線や時間の流れのギャップをどう埋めるか。AIに人間の見え方を技術的に再現してもらうことで、より使いやすいツールを作れるかもしれません。アップデート中のくすりづくりゲームや、XRDの学習ツールについてもお話ししています。</p><p><br></p><p>くすりづくりシミュレーター</p><p><a href="https://enjoytabletmaking.vercel.app">https://enjoytabletmaking.vercel.app</a></p><p><br></p><p>XRD Playground</p><p><a href="https://yokobo103.github.io/xrd-playground/">https://yokobo103.github.io/xrd-playground/</a></p><p><br></p><p>▼よこぼのAIラボ</p><p>AIで遊びながら、ゲーム・3D・動画・Web開発などを実験中。</p><p>日々の気づきや研究ログを発信しています。</p><p><a href="https://yokobo-ai-lab.vercel.app">https://yokobo-ai-lab.vercel.app</a></p>]]></description>
     <pubDate>Fri, 04 Dec 2026 09:00:00 +0900</pubDate>
