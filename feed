@@ -64,6 +64,16 @@ https://yokobo-ai-lab.vercel.app/]]></itunes:summary>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <item>
+    <title>#86 雑に投げる力</title>
+    <description><![CDATA[<p>研究ログ 第86回目は</p><p><br></p><p>雑に投げる力</p><p><br></p><p>会社で、文章レビューをしてくれるChatGPTのスキルを作り、みんなで育てていく仕組みを考えています。入力ファイル、AIの出力、人が最終的に直したファイルを同じ場所に置くだけで、その差をAIに分析してもらう仕組みです。</p><p><br></p><p>ところが説明会で、「雑にファイルを投げる」ことへの抵抗がある人もいると気づきました。AIに慣れていると自然に感じることでも、何が起きるかわからない不安があると、最初の一歩が難しい。まずは雑に投げて、思ったような反応がなければ人が違和感や意思を伝える。その線引きは、使いながら見つけていくものなのかもしれません。</p><p><br></p><p>AIが自動で成長するように見えても、実際には、AIの分析を人が確認し、次のバージョンに何を反映するかを選ぶ必要があります。AIに雑に投げてみることの大切さと、そこにある人の関わりについて考えた研究ログです。</p><p><br></p><p>▼よこぼのAIラボ</p><p>AIで遊びながら、ゲーム・3D・動画・Web開発などを実験中。</p><p>日々の気づきや研究ログを発信しています。</p><p><a href="https://yokobo-ai-lab.vercel.app">https://yokobo-ai-lab.vercel.app</a></p>]]></description>
+    <pubDate>Tue, 08 Dec 2026 09:00:00 +0900</pubDate>
+    <enclosure url="https://yokobo-podcast.yokobo-ai-lab.workers.dev/podcast/ep086.mp3" length="7949209" type="audio/mpeg"/>
+    <guid isPermaLink="false">yokobo-lab-ep086</guid>
+    <itunes:duration>496</itunes:duration>
+    <itunes:episode>86</itunes:episode>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>#85 世界を広げること、意思を持つこと</title>
     <description><![CDATA[<p>研究ログ 第85回目は</p><p><br></p><p>世界を広げること、意思を持つこと</p><p><br></p><p>今の仕事の範囲にとどまらず、隣の部署や工場など、普段とは違う世界に興味を持つ人たちの姿勢がいいなと感じています。自分の仕事の外側を見に行くことには、どんな意味があるのでしょうか。</p><p><br></p><p>社会は分業によって効率化してきた一方で、自分の世界だけを深掘りすると、全体を見渡しにくくなります。視野が狭いままだと、部分最適になったり、問いの立て方や問題の解決方法が限られたりする。だからこそ、いろいろな世界を見て、いろいろな見方をすることが大切なのかもしれません。</p><p><br></p><p>会社をよくしたいのか、業界をよくしたいのか、もっと大きな範囲をよくしたいのか。どの大きさで世界を見るかによって、持つ問いも、選ぶ方法も変わってきます。自分の世界を広げることについて、考えた研究ログです。</p><p><br></p><p>▼よこぼのAIラボ</p><p>AIで遊びながら、ゲーム・3D・動画・Web開発などを実験中。</p><p>日々の気づきや研究ログを発信しています。</p><p><a href="https://yokobo-ai-lab.vercel.app">https://yokobo-ai-lab.vercel.app</a></p>]]></description>
     <pubDate>Mon, 07 Dec 2026 09:00:00 +0900</pubDate>
