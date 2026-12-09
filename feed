@@ -64,6 +64,16 @@ https://yokobo-ai-lab.vercel.app/]]></itunes:summary>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <item>
+    <title>#88 自分の言葉を、未来の種にする</title>
+    <description><![CDATA[<p>研究ログ 第88回目は</p><p><br></p><p>自分の言葉を、未来の種にする</p><p><br></p><p>最近、ChatGPTとMuseに、週1回、自分の発言の中から重要な気づきを拾い上げて、蓄積してもらう取り組みを始めました。AIとものづくりをしていると、試行錯誤の中で生まれた気づきや違和感が、会話の流れと一緒に消えてしまうことがあるからです。</p><p><br></p><p>過去の発言をAIが参照できれば、別のAIとの会話にも文脈（コンテキスト）を渡せます。「前にこう話していたよね」というつながりが生まれれば、毎回リセットされた状態から始めずに、もう一段深く考えられるかもしれません。どうでもいいものはそぎ落とし、重要なものだけを残していくつもりです。</p><p><br></p><p>同じ発言でも、MuseとChatGPTでは解釈が違うことがあります。その違いを観察すると、過去の自分の言葉が、新しい思考やものの見方を生む種になる可能性を感じます。自分の言葉を蓄積する取り組みについて話しました。</p><p><br></p><p>▼よこぼのAIラボ</p><p>AIで遊びながら、ゲーム・3D・動画・Web開発などを実験中。</p><p>日々の気づきや研究ログを発信しています。</p><p><a href="https://yokobo-ai-lab.vercel.app">https://yokobo-ai-lab.vercel.app</a></p>]]></description>
+    <pubDate>Thu, 10 Dec 2026 09:00:00 +0900</pubDate>
+    <enclosure url="https://yokobo-podcast.yokobo-ai-lab.workers.dev/podcast/ep088.mp3" length="9302143" type="audio/mpeg"/>
+    <guid isPermaLink="false">yokobo-lab-ep088</guid>
+    <itunes:duration>581</itunes:duration>
+    <itunes:episode>88</itunes:episode>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>#87 AIを使わなくて済むように、AIを使う</title>
     <description><![CDATA[<p>研究ログ 第87回目は</p><p><br></p><p>AIを使わなくて済むように、AIを使う</p><p><br></p><p>ロボットカーに、ついにロボットアームが付きました。AIに設計してもらいながら3Dプリンターで部品を作り、何度もやり取りを重ねて完成させたものです。</p><p><br></p><p>アームが完成したあと、電気信号をどれだけ送ると何ミリ動くのかを、AIと会話しながら一つずつ確認していました。でも、これでは会話の手間もAIの使用量も大きい。そこで、電気信号を自分で変え、実際の動きを測って記録するツールをAIに作ってもらいました。</p><p><br></p><p>AIに何度もお願いするのではなく、AIを使わなくて済むような道具をAIに作ってもらう。現実世界の情報を人が集めてまとめてからAIに渡すことで、会話のコストを小さくできるかもしれません。ロボットアームづくりを通じて、AIとの付き合い方を考えた研究ログです。</p><p><br></p><p>▼よこぼのAIラボ</p><p>AIで遊びながら、ゲーム・3D・動画・Web開発などを実験中。</p><p>日々の気づきや研究ログを発信しています。</p><p><a href="https://yokobo-ai-lab.vercel.app">https://yokobo-ai-lab.vercel.app</a></p>]]></description>
     <pubDate>Wed, 09 Dec 2026 09:00:00 +0900</pubDate>
