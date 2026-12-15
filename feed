@@ -64,6 +64,16 @@ https://yokobo-ai-lab.vercel.app/]]></itunes:summary>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <item>
+    <title>#92 やれるかわからないこともAIに頼む</title>
+    <description><![CDATA[<p>研究ログ 第92回目は</p><p><br></p><p>やれるかわからないこともAIに頼む</p><p><br></p><p>AI活用事例の共有会について話している中で、AIの使い方に関するキーワードに気づきました。それは、AIにできるとわかっていることだけを頼むのではなく、できるかわからないことも投げてみる、ということです。</p><p><br></p><p>例えば僕は、製品ごとの担当者リストから、リマインドメールの宛先と本文を自動で下書きする仕組みを作っています。また、最近取り組んでいるくすりづくりゲームの3D部分も、最初からできるとわかっていたわけではありません。AIと相談しながら、できる方法を探っていきました。</p><p><br></p><p>過去のAIではできなかったことが、今のAIではできるようになっているかもしれません。決まった使い方を整えることも大切ですが、新しいことを始めるときは、「これできるのかな」と思う段階でAIに投げてみることが重要なのではないか。そんなAIの使い方について考えました。</p><p><br></p><p>▼よこぼのAIラボ</p><p>AIで遊びながら、ゲーム・3D・動画・Web開発などを実験中。</p><p>日々の気づきや研究ログを発信しています。</p><p><a href="https://yokobo-ai-lab.vercel.app">https://yokobo-ai-lab.vercel.app</a></p>]]></description>
+    <pubDate>Thu, 17 Dec 2026 09:00:00 +0900</pubDate>
+    <enclosure url="https://yokobo-podcast.yokobo-ai-lab.workers.dev/podcast/ep092.mp3" length="7572210" type="audio/mpeg"/>
+    <guid isPermaLink="false">yokobo-lab-ep092</guid>
+    <itunes:duration>473</itunes:duration>
+    <itunes:episode>92</itunes:episode>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>#91 不満はなくならず、入れ替わる</title>
     <description><![CDATA[<p>研究ログ 第91回目は</p><p><br></p><p>不満はなくならず、入れ替わる</p><p><br></p><p>風邪をひいて眠れない夜、鼻づまりが薬で解消されたと思ったら、今度は喉の違和感が気になって眠れなくなりました。一つの問題が解決すると、次の問題が見えてくる。この体験が、TOC（制約理論）のボトルネックの話に似ていると感じました。</p><p><br></p><p>全体を妨げている一番大きな制約を解消すると、次の制約が現れる。だから、不満はなくなるというより、次の改善対象へ移っていくのかもしれません。不満そのものが悪いのではなく、今いちばん影響の大きい場所を教えてくれるものだと考えました。</p><p><br></p><p>どの不満が大きいのかを見えるようにして、解決する順番を考える。日常の体調不良から、問題解決の優先順位について考えた研究ログです。</p><p><br></p><p>▼よこぼのAIラボ</p><p>AIで遊びながら、ゲーム・3D・動画・Web開発などを実験中。</p><p>日々の気づきや研究ログを発信しています。</p><p><a href="https://yokobo-ai-lab.vercel.app">https://yokobo-ai-lab.vercel.app</a></p>]]></description>
     <pubDate>Wed, 16 Dec 2026 09:00:00 +0900</pubDate>
