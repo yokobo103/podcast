@@ -64,6 +64,16 @@ https://yokobo-ai-lab.vercel.app/]]></itunes:summary>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <item>
+    <title>#93 忘れること、捨てること、そして価値観</title>
+    <description><![CDATA[<p>研究ログ 第93回目は</p><p><br></p><p>忘れること、捨てること、そして価値観</p><p><br></p><p>『思考の整理学』を読んでいて、「忘れるのは、価値観に基づいて忘れる」という言葉に出会いました。忘れることは悪いことのように言われがちですが、頭の中を整理するためには必要な機能です。大切なことは残り、残っているものが自分の価値観を形づくっているのかもしれません。</p><p><br></p><p>最近、僕のラボの仕組みを見直してもらったところ、「捨てる仕組みがない」と指摘されました。パソコンの中には、ゲームや3Dプリンターなどで作ったものがたまる一方です。そこで、何を残し、何を捨てるのかをAIとの対話で決め、基準に沿ってエージェントが候補を出し、僕が確認する仕組みを試しています。大事なものをバックアップする仕組みも同時に考えています。</p><p><br></p><p>人が忘れることと、パソコンの中のデータを捨てること。一見違うようで、どちらも「何を大切にするか」という価値観に基づいています。作ることだけでなく、忘れることや捨てることの基準も大切なのではないか。そんなことを考えた研究ログです。</p><p><br></p><p>▼よこぼのAIラボ</p><p>AIで遊びながら、ゲーム・3D・動画・Web開発などを実験中。</p><p>日々の気づきや研究ログを発信しています。</p><p><a href="https://yokobo-ai-lab.vercel.app">https://yokobo-ai-lab.vercel.app</a></p>]]></description>
+    <pubDate>Fri, 18 Dec 2026 09:00:00 +0900</pubDate>
+    <enclosure url="https://yokobo-podcast.yokobo-ai-lab.workers.dev/podcast/ep093.mp3" length="9211864" type="audio/mpeg"/>
+    <guid isPermaLink="false">yokobo-lab-ep093</guid>
+    <itunes:duration>575</itunes:duration>
+    <itunes:episode>93</itunes:episode>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>#92 やれるかわからないこともAIに頼む</title>
     <description><![CDATA[<p>研究ログ 第92回目は</p><p><br></p><p>やれるかわからないこともAIに頼む</p><p><br></p><p>AI活用事例の共有会について話している中で、AIの使い方に関するキーワードに気づきました。それは、AIにできるとわかっていることだけを頼むのではなく、できるかわからないことも投げてみる、ということです。</p><p><br></p><p>例えば僕は、製品ごとの担当者リストから、リマインドメールの宛先と本文を自動で下書きする仕組みを作っています。また、最近取り組んでいるくすりづくりゲームの3D部分も、最初からできるとわかっていたわけではありません。AIと相談しながら、できる方法を探っていきました。</p><p><br></p><p>過去のAIではできなかったことが、今のAIではできるようになっているかもしれません。決まった使い方を整えることも大切ですが、新しいことを始めるときは、「これできるのかな」と思う段階でAIに投げてみることが重要なのではないか。そんなAIの使い方について考えました。</p><p><br></p><p>▼よこぼのAIラボ</p><p>AIで遊びながら、ゲーム・3D・動画・Web開発などを実験中。</p><p>日々の気づきや研究ログを発信しています。</p><p><a href="https://yokobo-ai-lab.vercel.app">https://yokobo-ai-lab.vercel.app</a></p>]]></description>
     <pubDate>Thu, 17 Dec 2026 09:00:00 +0900</pubDate>
