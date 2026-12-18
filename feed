@@ -64,6 +64,16 @@ https://yokobo-ai-lab.vercel.app/]]></itunes:summary>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <item>
+    <title>#94 分からないからこそ、教材を作る</title>
+    <description><![CDATA[<p>研究ログ 第94回目は</p><p><br></p><p>分からないからこそ、教材を作る</p><p><br></p><p>最近、NMRという分析手法の学習ツールを作りました。NMRは化学物質の構造を読み解くための手法で、MRIと同じ原理を使っています。僕自身も学生時代に習ったものの、原理を完全に理解しているわけではなく、仕事で説明するときも「これで合ってるんだっけ？」と思うことがありました。</p><p><br></p><p>そこで、AIに学習ツールを作ってもらい、わからないところを別のAIに説明してもらいながら、自分の理解を深めていきました。最初は40〜50点ぐらいだった理解が、やり取りを重ねるうちに少しずつ上がっていく。理解した人が教材を作るのではなく、学びながら教材を作るという、ちょっと不思議な形になりました。</p><p><br></p><p>今回作ったNMR学習ツールはこちらです。</p><p><a href="https://yokobo103.github.io/nmr-playground/">https://yokobo103.github.io/nmr-playground/</a></p><p><br></p><p>教材は、詳しい人が作るものだと思いがちです。でも、自分が学ぶためにAIと教材を作ってみるのも、理解を深める方法になるのかもしれません。AIに作ってもらったものをそのまま使うのではなく、わからないところを問い直し、試行錯誤しながら学習ツールを育てていく。そんな新しい学び方について考えました。</p><p><br></p><p>▼よこぼのAIラボ</p><p>AIで遊びながら、ゲーム・3D・動画・Web開発などを実験中。</p><p>日々の気づきや研究ログを発信しています。</p><p><a href="https://yokobo-ai-lab.vercel.app">https://yokobo-ai-lab.vercel.app</a></p>]]></description>
+    <pubDate>Sat, 19 Dec 2026 09:00:00 +0900</pubDate>
+    <enclosure url="https://yokobo-podcast.yokobo-ai-lab.workers.dev/podcast/ep094.mp3" length="9378630" type="audio/mpeg"/>
+    <guid isPermaLink="false">yokobo-lab-ep094</guid>
+    <itunes:duration>586</itunes:duration>
+    <itunes:episode>94</itunes:episode>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>#93 忘れること、捨てること、そして価値観</title>
     <description><![CDATA[<p>研究ログ 第93回目は</p><p><br></p><p>忘れること、捨てること、そして価値観</p><p><br></p><p>『思考の整理学』を読んでいて、「忘れるのは、価値観に基づいて忘れる」という言葉に出会いました。忘れることは悪いことのように言われがちですが、頭の中を整理するためには必要な機能です。大切なことは残り、残っているものが自分の価値観を形づくっているのかもしれません。</p><p><br></p><p>最近、僕のラボの仕組みを見直してもらったところ、「捨てる仕組みがない」と指摘されました。パソコンの中には、ゲームや3Dプリンターなどで作ったものがたまる一方です。そこで、何を残し、何を捨てるのかをAIとの対話で決め、基準に沿ってエージェントが候補を出し、僕が確認する仕組みを試しています。大事なものをバックアップする仕組みも同時に考えています。</p><p><br></p><p>人が忘れることと、パソコンの中のデータを捨てること。一見違うようで、どちらも「何を大切にするか」という価値観に基づいています。作ることだけでなく、忘れることや捨てることの基準も大切なのではないか。そんなことを考えた研究ログです。</p><p><br></p><p>▼よこぼのAIラボ</p><p>AIで遊びながら、ゲーム・3D・動画・Web開発などを実験中。</p><p>日々の気づきや研究ログを発信しています。</p><p><a href="https://yokobo-ai-lab.vercel.app">https://yokobo-ai-lab.vercel.app</a></p>]]></description>
     <pubDate>Fri, 18 Dec 2026 09:00:00 +0900</pubDate>
