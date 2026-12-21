@@ -64,6 +64,16 @@ https://yokobo-ai-lab.vercel.app/]]></itunes:summary>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <item>
+    <title>#95 人間って、なんて優秀なんだろう！</title>
+    <description><![CDATA[<p>研究ログ 第95回目は</p><p><br></p><p>人間って、なんて優秀なんだろう！</p><p><br></p><p>ロボットカーにアームを取り付けて、小さなスポンジをつかめるようになりました。遠隔操作で物を持ち上げられるようになったので、次はロボット自身が物を認識してつかむところまで進めたい。ところが、そのためには「目」が足りませんでした。</p><p><br></p><p>これまで使っていた古いiPhoneのカメラでは手元が見づらく、小型カメラを追加することにしました。でも、カメラをどこに付けるか、暗い場所をどう見るかを考えているうちに、アームの形状から見直すことに。なかなか一筋縄ではいきませんが、また1から作り直すのも楽しいところです。</p><p><br></p><p>そんな試行錯誤をしていると、人間の体がいかに優秀かに気づきます。耳で後ろから来る車を感じ、目は暗さやまぶしさに適応し、手はつかんだ物が壊れないよう力を調整している。ロボットカーに目や手を足そうとしているからこそ見えてきた、人間のすごさについて話しました。</p><p><br></p><p>▼よこぼのAIラボ</p><p>AIで遊びながら、ゲーム・3D・動画・Web開発などを実験中。</p><p>日々の気づきや研究ログを発信しています。</p><p><a href="https://yokobo-ai-lab.vercel.app">https://yokobo-ai-lab.vercel.app</a></p>]]></description>
+    <pubDate>Tue, 22 Dec 2026 09:00:00 +0900</pubDate>
+    <enclosure url="https://yokobo-podcast.yokobo-ai-lab.workers.dev/podcast/ep095.mp3" length="7371590" type="audio/mpeg"/>
+    <guid isPermaLink="false">yokobo-lab-ep095</guid>
+    <itunes:duration>460</itunes:duration>
+    <itunes:episode>95</itunes:episode>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>#94 分からないからこそ、教材を作る</title>
     <description><![CDATA[<p>研究ログ 第94回目は</p><p><br></p><p>分からないからこそ、教材を作る</p><p><br></p><p>最近、NMRという分析手法の学習ツールを作りました。NMRは化学物質の構造を読み解くための手法で、MRIと同じ原理を使っています。僕自身も学生時代に習ったものの、原理を完全に理解しているわけではなく、仕事で説明するときも「これで合ってるんだっけ？」と思うことがありました。</p><p><br></p><p>そこで、AIに学習ツールを作ってもらい、わからないところを別のAIに説明してもらいながら、自分の理解を深めていきました。最初は40〜50点ぐらいだった理解が、やり取りを重ねるうちに少しずつ上がっていく。理解した人が教材を作るのではなく、学びながら教材を作るという、ちょっと不思議な形になりました。</p><p><br></p><p>今回作ったNMR学習ツールはこちらです。</p><p><a href="https://yokobo103.github.io/nmr-playground/">https://yokobo103.github.io/nmr-playground/</a></p><p><br></p><p>教材は、詳しい人が作るものだと思いがちです。でも、自分が学ぶためにAIと教材を作ってみるのも、理解を深める方法になるのかもしれません。AIに作ってもらったものをそのまま使うのではなく、わからないところを問い直し、試行錯誤しながら学習ツールを育てていく。そんな新しい学び方について考えました。</p><p><br></p><p>▼よこぼのAIラボ</p><p>AIで遊びながら、ゲーム・3D・動画・Web開発などを実験中。</p><p>日々の気づきや研究ログを発信しています。</p><p><a href="https://yokobo-ai-lab.vercel.app">https://yokobo-ai-lab.vercel.app</a></p>]]></description>
     <pubDate>Sat, 19 Dec 2026 09:00:00 +0900</pubDate>
