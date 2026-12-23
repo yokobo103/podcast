@@ -64,6 +64,16 @@ https://yokobo-ai-lab.vercel.app/]]></itunes:summary>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <item>
+    <title>#97 インターフェース＝ほんやくコンニャク</title>
+    <description><![CDATA[<p>研究ログ 第97回目は</p><p><br></p><p>インターフェース＝ほんやくコンニャク</p><p><br></p><p>会社の業務改善で、文書を登録するための管理ツールを作りました。必要なファイルを登録用フォルダに入れると、管理番号を付け、ファイルを移動し、一覧表にも登録してくれる仕組みです。機械的な作業を減らせる一方で、入力ミスや登録エラーが起きたとき、次に誰が何をすればいいのかがわかりにくいという課題がありました。</p><p><br></p><p>そこで、エラーの内容や対応する人、次にやることが見えるダッシュボードを作りました。さらに、マニュアルを読むだけではなく、質問にボタンで答えていくと対応方法がわかり、その操作自体が対応記録にもなるツールも作りました。</p><p><br></p><p>どちらも本体のプログラムを大きく変えたわけではありません。システムと人の間をつなぐインターフェースを変えただけです。AIと一緒なら、この表側の見せ方をどんどん試して改良できる。インターフェースは、システムを人間向けに翻訳する「ほんやくコンニャク」のようなものなのかもしれない。そんな気づきについて話しました。</p><p><br></p><p>▼よこぼのAIラボ</p><p>AIで遊びながら、ゲーム・3D・動画・Web開発などを実験中。</p><p>日々の気づきや研究ログを発信しています。</p><p><a href="https://yokobo-ai-lab.vercel.app">https://yokobo-ai-lab.vercel.app</a></p>]]></description>
+    <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
+    <enclosure url="https://yokobo-podcast.yokobo-ai-lab.workers.dev/podcast/ep097.mp3" length="9773183" type="audio/mpeg"/>
+    <guid isPermaLink="false">yokobo-lab-ep097</guid>
+    <itunes:duration>610</itunes:duration>
+    <itunes:episode>97</itunes:episode>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>#96 GPTとはじめる、入門書入門</title>
     <description><![CDATA[<p>研究ログ 第96回目は</p><p><br></p><p>GPTとはじめる、入門書入門</p><p><br></p><p>以前、ニーチェの言葉に引っかかった話をしました。そこからニーチェについて学んでみようと思い、入門書を読み始める前に、GPTにニーチェの人生や時代背景、関わりの深い人物についていろいろ聞いてみました。</p><p><br></p><p>特に面白かったのは、時代背景を先に知っておくことです。現代の価値観だけで読むと「どうしてそんなことをするんだろう」と引っかかる場面も、当時の生活や考え方を知っていると、少し見え方が変わります。登場人物も、先に教えてもらっていると「この人が出てきたか」と楽しみながら読めました。</p><p><br></p><p>本を読む前にGPTと周辺情報を話しておくと、ネタバレを避けながら、入門書の内容が入りやすくなるかもしれません。著者の人生、時代背景、主要人物を先に押さえる。ニーチェをきっかけに見つけた、本の読み方について紹介しました。</p><p><br></p><p>▼よこぼのAIラボ</p><p>AIで遊びながら、ゲーム・3D・動画・Web開発などを実験中。</p><p>日々の気づきや研究ログを発信しています。</p><p><a href="https://yokobo-ai-lab.vercel.app">https://yokobo-ai-lab.vercel.app</a></p>]]></description>
     <pubDate>Wed, 23 Dec 2026 09:00:00 +0900</pubDate>
