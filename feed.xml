@@ -64,6 +64,16 @@ https://yokobo-ai-lab.vercel.app/]]></itunes:summary>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <item>
+    <title>#98 白いスポンジからの卒業と抽象化</title>
+    <description><![CDATA[<p>研究ログ 第98回目は</p><p><br></p><p>白いスポンジからの卒業と抽象化</p><p><br></p><p>ロボットカーのアームに取り付けたカメラで、白いスポンジを認識してつかみ、持ち上げることに成功しました。大きな一歩です。ただ、今できているのは、特定の大きさと色のスポンジをつかむこと。別の形や色の物体でも同じようにできるかというと、まだわかりません。</p><p><br></p><p>白いスポンジを認識してつかめた瞬間の動画です。</p><p><a href="https://youtu.be/g8Bzb7B-CDk?si=p-t1fVWhNQGSKKt3">https://youtu.be/g8Bzb7B-CDk?si=p-t1fVWhNQGSKKt3</a></p><p><br></p><p>白いスポンジに合わせたルールを増やしていくと、そのスポンジには強くなっても、別の物体には対応できなくなります。どのルールを残し、どれを捨てるのか。特定の対象に依存しない、共通のルールを見つける必要があります。</p><p><br></p><p>『思考の整理学』に出てきた「抽象化の階段」という考え方が、まさにこのことに重なりました。個別の経験から共通する構造を抜き出し、別の場面にも使える形にする。白いスポンジから卒業して、別の物体もつかめるロボットアームにするために、抽象化について考えた研究ログです。</p><p><br></p><p>▼よこぼのAIラボ</p><p>AIで遊びながら、ゲーム・3D・動画・Web開発などを実験中。</p><p>日々の気づきや研究ログを発信しています。</p><p><a href="https://yokobo-ai-lab.vercel.app">https://yokobo-ai-lab.vercel.app</a></p>]]></description>
+    <pubDate>Fri, 25 Dec 2026 09:00:00 +0900</pubDate>
+    <enclosure url="https://yokobo-podcast.yokobo-ai-lab.workers.dev/podcast/ep098.mp3" length="10870744" type="audio/mpeg"/>
+    <guid isPermaLink="false">yokobo-lab-ep098</guid>
+    <itunes:duration>679</itunes:duration>
+    <itunes:episode>98</itunes:episode>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>#97 インターフェース＝ほんやくコンニャク</title>
     <description><![CDATA[<p>研究ログ 第97回目は</p><p><br></p><p>インターフェース＝ほんやくコンニャク</p><p><br></p><p>会社の業務改善で、文書を登録するための管理ツールを作りました。必要なファイルを登録用フォルダに入れると、管理番号を付け、ファイルを移動し、一覧表にも登録してくれる仕組みです。機械的な作業を減らせる一方で、入力ミスや登録エラーが起きたとき、次に誰が何をすればいいのかがわかりにくいという課題がありました。</p><p><br></p><p>そこで、エラーの内容や対応する人、次にやることが見えるダッシュボードを作りました。さらに、マニュアルを読むだけではなく、質問にボタンで答えていくと対応方法がわかり、その操作自体が対応記録にもなるツールも作りました。</p><p><br></p><p>どちらも本体のプログラムを大きく変えたわけではありません。システムと人の間をつなぐインターフェースを変えただけです。AIと一緒なら、この表側の見せ方をどんどん試して改良できる。インターフェースは、システムを人間向けに翻訳する「ほんやくコンニャク」のようなものなのかもしれない。そんな気づきについて話しました。</p><p><br></p><p>▼よこぼのAIラボ</p><p>AIで遊びながら、ゲーム・3D・動画・Web開発などを実験中。</p><p>日々の気づきや研究ログを発信しています。</p><p><a href="https://yokobo-ai-lab.vercel.app">https://yokobo-ai-lab.vercel.app</a></p>]]></description>
     <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
