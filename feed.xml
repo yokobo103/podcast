@@ -64,6 +64,16 @@ https://yokobo-ai-lab.vercel.app/]]></itunes:summary>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <item>
+    <title>#99 よこぼの2026年ふりかえり</title>
+    <description><![CDATA[<p>研究ログ 第99回目は</p><p><br></p><p>よこぼの2026年ふりかえり</p><p><br></p><p>今年いちばん予想外にハマったのは、ロボットカーづくりでした。3Dプリンターも買って、自分で物を作れるようになったことで、身の回りの物の見え方まで変わりました。年の初めには、朝早く起きてロボットカーを作り、ポッドキャストを収録しているとは思っていなかったと思います。</p><p><br></p><p>ポッドキャストを始めたことも大きな変化でした。最初は収録に勇気が必要でしたが、続けるうちに、声に出して考えを整理するハードルが下がりました。そのおかげで、AIとの対話も早くなり、「次はこれをやってみよう」と活動が広がっていったように感じます。</p><p><br></p><p>振り返ってみると、3Dプリンターもロボットカーも、AIや講座との出会いがあったタイミングで始めていました。もっと早くやればよかったと思うことはあまりなく、その時々でちょうどいいきっかけがあったのだと思います。見えないハードルが少しずつ下がっていった2026年を振り返り、今年聞いてくださった皆さんへの感謝と、来年も続けていきたいことを話しました。</p><p><br></p><p>▼よこぼのAIラボ</p><p>AIで遊びながら、ゲーム・3D・動画・Web開発などを実験中。</p><p>日々の気づきや研究ログを発信しています。</p><p><a href="https://yokobo-ai-lab.vercel.app">https://yokobo-ai-lab.vercel.app</a></p>]]></description>
+    <pubDate>Sat, 26 Dec 2026 09:00:00 +0900</pubDate>
+    <enclosure url="https://yokobo-podcast.yokobo-ai-lab.workers.dev/podcast/ep099.mp3" length="14446803" type="audio/mpeg"/>
+    <guid isPermaLink="false">yokobo-lab-ep099</guid>
+    <itunes:duration>902</itunes:duration>
+    <itunes:episode>99</itunes:episode>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
     <title>#98 白いスポンジからの卒業と抽象化</title>
     <description><![CDATA[<p>研究ログ 第98回目は</p><p><br></p><p>白いスポンジからの卒業と抽象化</p><p><br></p><p>ロボットカーのアームに取り付けたカメラで、白いスポンジを認識してつかみ、持ち上げることに成功しました。大きな一歩です。ただ、今できているのは、特定の大きさと色のスポンジをつかむこと。別の形や色の物体でも同じようにできるかというと、まだわかりません。</p><p><br></p><p>白いスポンジを認識してつかめた瞬間の動画です。</p><p><a href="https://youtu.be/g8Bzb7B-CDk?si=p-t1fVWhNQGSKKt3">https://youtu.be/g8Bzb7B-CDk?si=p-t1fVWhNQGSKKt3</a></p><p><br></p><p>白いスポンジに合わせたルールを増やしていくと、そのスポンジには強くなっても、別の物体には対応できなくなります。どのルールを残し、どれを捨てるのか。特定の対象に依存しない、共通のルールを見つける必要があります。</p><p><br></p><p>『思考の整理学』に出てきた「抽象化の階段」という考え方が、まさにこのことに重なりました。個別の経験から共通する構造を抜き出し、別の場面にも使える形にする。白いスポンジから卒業して、別の物体もつかめるロボットアームにするために、抽象化について考えた研究ログです。</p><p><br></p><p>▼よこぼのAIラボ</p><p>AIで遊びながら、ゲーム・3D・動画・Web開発などを実験中。</p><p>日々の気づきや研究ログを発信しています。</p><p><a href="https://yokobo-ai-lab.vercel.app">https://yokobo-ai-lab.vercel.app</a></p>]]></description>
     <pubDate>Fri, 25 Dec 2026 09:00:00 +0900</pubDate>
